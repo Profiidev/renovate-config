@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:best-practices", "group:allNonMajor", ":automergeMinor", "group:allDigest"],
-  "schedule": ["* 0-12 1 * *"], // first day of the month, between 00:00 and 12:00
+  "schedule": ["* 0 1 * *"], // first day of the month, between 00:00 and 00:59 UTC
   "ignorePaths": ["**/node_modules/**"],
   "gitIgnoredAuthors": ["276593624+profidev-commit-bot[bot]@users.noreply.github.com"],
   "packageRules": [
@@ -25,7 +25,7 @@
   },
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["* 0-12 * * 1"] // every Monday, between 00:00 and 12:00
+    "schedule": ["* 0 * * 1"] // every Monday, between 00:00 and 00:59 UTC
   },
   "digest": {
     "automerge": true
